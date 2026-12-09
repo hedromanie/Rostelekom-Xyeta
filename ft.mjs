@@ -1,0 +1,10 @@
+﻿const PORT=9222; const list=await (await fetch(`http://127.0.0.1:${PORT}/json/list`)).json();
+const t=list.filter(x=>x.type==='page')[0];
+const ws=new WebSocket(t.webSocketDebuggerUrl); await new Promise(r=>ws.addEventListener('open',r));
+let id=0; const p=new Map(); ws.addEventListener('message',e=>{const m=JSON.parse(e.data); if(m.id&&p.has(m.id)){p.get(m.id)(m);p.delete(m.id);}});
+const send=(method,params={})=>new Promise(r=>{const i=++id;p.set(i,r);ws.send(JSON.stringify({id:i,method,params}));});
+await send('Page.enable');
+const {result}=await send('Page.getFrameTree');
+const out=[]; (function walk(n,d){ const f=n.frame; out.push({d, id:f.id, url:(f.url||'').slice(-70)}); for(const c of n.childFrames||[]) walk(c,d+1); })(result.frameTree,0);
+console.log(out.map(o=>'  '.repeat(o.d)+o.url).join('\n'));
+ws.close(); process.exit(0);

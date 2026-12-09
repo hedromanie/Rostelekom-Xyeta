@@ -1,0 +1,5 @@
+[1208/192730.374:ERROR:third_party\crashpad\crashpad\client\crashpad_client_win.cc:457] OpenProcess: Отказано в доступе. (0x5)
+[10124:9900:1208/192730.514:ERROR:chrome\installer\util\google_update_settings_win.cc:546] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set usagestats; result: 5
+[10124:9900:1208/192730.516:ERROR:chrome\installer\util\google_update_settings_win.cc:589] Failed opening key Software\Microsoft\EdgeUpdate\ClientStateMedium\{56EB18F8-B008-4CBD-B6D2-8C97FE7E9062} to set urlstats; result: 5
+[10124:5384:1208/192730.520:FATAL:mojo\public\cpp\platform\platform_channel.cc:187] Check failed: . : Отказано в доступе. (0x5)
+[1208/192730.521:ERROR:third_party\crashpad\crashpad\client\crashpad_client_win.cc:159] crash server failed to launch
