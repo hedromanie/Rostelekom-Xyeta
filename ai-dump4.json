@@ -1,0 +1,332 @@
+[
+ {
+  "n": 1,
+  "q": "Какой алгоритм первым победил чемпиона мира по шахматам?",
+  "opts": [
+   "Siri",
+   "Deep Blue",
+   "Watson",
+   "AlphaGo"
+  ],
+  "picked": "Deep Blue"
+ },
+ {
+  "n": 2,
+  "q": "Какой алгоритм первым победил чемпиона мира по шахматам?",
+  "opts": [
+   "Siri",
+   "Deep Blue",
+   "Watson",
+   "AlphaGo"
+  ],
+  "picked": "Deep Blue"
+ },
+ {
+  "n": 3,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 4,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 5,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 6,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 7,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 8,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 9,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 10,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 11,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 12,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 13,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 14,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 15,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 16,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 17,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 18,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 19,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 20,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 21,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 22,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 23,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 24,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 25,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 26,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 27,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 28,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 29,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ },
+ {
+  "n": 30,
+  "q": "Какая библиотека ИИ разработана Google?",
+  "opts": [
+   "GMail",
+   "GoogleGPT",
+   "TensorFlow",
+   "TheFlow"
+  ],
+  "picked": "[default] GMail"
+ }
+]
